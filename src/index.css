@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+/* ---------------- Hero & Effects ---------------- */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+.nunito-sans {
+  font-family: "Nunito Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100, "YTLC" 500;
+}
+
+@keyframes ctaPulse {
+  0% {
+    box-shadow: 0 0 0px rgba(0, 0, 0, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 18px rgba(0, 0, 0, 0.45);
+  }
+  100% {
+    box-shadow: 0 0 0px rgba(0, 0, 0, 0.25);
+  }
+}
+
+.animate-ctaPulse {
+  animation: ctaPulse 2.4s infinite ease-in-out;
+}
+
+@keyframes ctaBounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-ctaBounce {
+  animation: ctaBounce 1s infinite ease-in-out;
+}
+
+@keyframes ctaGentlePulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-ctaGentlePulse {
+  animation: ctaGentlePulse 1.5s infinite ease-in-out;
+}
